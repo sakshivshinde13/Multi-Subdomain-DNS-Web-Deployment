@@ -4,7 +4,7 @@ This project involves the deployment of a website using a three-subdomain archit
 
 The deployment is implemented following industry best practices for DNS configuration, hosting, and production deployment. By utilizing multiple subdomains, the project achieves improved traffic routing, enhanced security boundaries, and flexibility for future expansion. This setup reflects a real-world, production-ready approach to deploying modern web applications.
 ## Project Deployment Architecture
-![alt text](image-10.png)
+![alt text](<ChatGPT Image Feb 10, 2026, 08_09_04 PM.png>)
 ## Technologies Used
 
 1. Amazon EC2 – For hosting the web server and project files.
